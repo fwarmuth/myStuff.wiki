@@ -4,5 +4,5 @@ Following aspacts are covered:
 + Functions
 + Classes
 + Comments
-#Naming
+# Naming
 All Names need to be describing. Give reasonable descriptive names. Good code is not short, good code should be immediatly understandable by a new reader. Do not hesitate to write long names! Avoid untypical abbreviations, as well as self made abbreviations.
