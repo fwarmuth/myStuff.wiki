@@ -45,7 +45,7 @@ Tipp, write your code with short names, but refactor before committing.
 
 
 ### Folder and File naming
-All folders, is this case modules, inside the source segments need to be capatilized. The segments: brain, motion, tuhhsdk and vision are the only uncapitalized folders.
+All folders, in most cases modules, inside the source segments need to be capatilized. The segments: brain, motion, tuhhsdk and vision are the only uncapitalized folders.
 
 ### Type Names
 ToDo
@@ -53,9 +53,9 @@ ToDo
 ToDo
 ***
 ## Functions
-Short functions
+Short functions.
 
-Avoid function overloading.
+Avoid function overloading. - increases readability
 
 All parameters passed by reference must be labeled `const`.
 ### Parameter Ordering
