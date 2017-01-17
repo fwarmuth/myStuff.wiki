@@ -19,6 +19,8 @@
 + **Namespace names** - starting with upper case letters.
 
 
+***
+***
 
 # HULKs conding convention 
 This pages introduces the HCC (HULKs conding convention). Getting the code base more consitent and to create a unitited coding style amoung the engineer . New developers should be able to read and understand the code easily.
@@ -47,14 +49,16 @@ All folders, is this case modules, inside the source segments need to be capatil
 ToDo
 ### Variable Names
 ToDo
-
+***
 ## Functions
-Short fuctions
+Short functions
+
 Avoid function overloading.
-All parameters passed by reference must be labeled const.
+
+All parameters passed by reference must be labeled `const`.
 ### Parameter Ordering
 ToDo
-
+***
 ##Classes
 all classes need a coresponding header files (.hpp)
 ###Declaration Order
@@ -63,7 +67,9 @@ Do not mix private, protected and public declarations
 ###Struct vs Class
 Struct = passive object, only carries data
 Rest -> Class
-
+***
 ##Comments
-`//` for inline comments
-`/* bla bla bla */` for block or longer comments
+use `//` for inline comments
+
+and `/* bla bla bla */` for block or longer comments
+
