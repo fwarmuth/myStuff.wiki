@@ -23,15 +23,16 @@
 ***
 
 # HULKs conding convention 
-This pages introduces the HCC (HULKs conding convention). Getting the code base more consitent and to create a unitited coding style amoung the engineer . New developers should be able to read and understand the code easily.
+This pages introduces the HCC (HULKs conding convention). Getting the code base more consitent and to create a unitited coding style amoung all engineers are proposes of the page. New developers should be able to read and understand the code easily.
 Following aspacts are covered:
 + Naming in general
 + Functions
 + Classes
 + Comments
++ Format
 
-## Naming
-All Names need to be describing the usage. Give reasonable descriptive names. Good code is not short, good code should be immediatly understandable by a new reader. Do not hesitate to write long names! Avoid untypical abbreviations, as well as self made abbreviations.
+## Naming in general
+All names need to be descriptive at all times! Give reasonable descriptive names. Good code is not short, good code should be immediatly understandable by a new reader. Do not hesitate to write long names! Avoid untypical abbreviations, as well as self made abbreviations.
 **Example:**
 
 `unsigned short goalCounter=0;`
@@ -40,6 +41,7 @@ and not like this
 
 `unsigned short goCntr=0;`
 
+Tipp, write your code with short names, but refactor before committing.
 
 
 ### Folder and File naming
@@ -60,16 +62,25 @@ All parameters passed by reference must be labeled `const`.
 ToDo
 ***
 ##Classes
-all classes need a coresponding header files (.hpp)
+Struct -> passive object, only carries data
+Rest -> Class
 ###Declaration Order
 Start with pubilc section, proteted before private.
 Do not mix private, protected and public declarations
 ###Struct vs Class
-Struct = passive object, only carries data
-Rest -> Class
+
 ***
 ##Comments
 use `//` for inline comments
 
 and `/* bla bla bla */` for block or longer comments
 
+##Format
+A line of code should not be longer then 80 characters.
+After and infront brackets `()`, `[]` or `{}` the should be no space. `functionA(input)` not `functionA( input )`
+###Delariations
+the return type of a function/method should be in the same line as teh function/method name. Input parameter on the same line if they fit. Use paramter lists:
+```
+    ReturnType ClassName::reallyLongFunctionName(Type par_name1, Type par_name2,
+                                                 Type par_name3) {
+```
